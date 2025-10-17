@@ -1,0 +1,5 @@
+Flask
+flask-core=4.0.0
+pandas
+numpy
+matplotlib
